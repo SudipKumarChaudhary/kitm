@@ -1,0 +1,30 @@
+.app{
+    width: 500px;
+    height: 400px;
+    background: red;
+    float: left;
+
+}
+
+.app2{
+    width: 500px;
+    height: 400px;
+    background: tomato;
+    float: left;
+    margin-left: 50px;
+}
+.app3{
+    width: 500px;
+    height: 400px;
+    background: yellow;
+    float: left;
+    margin-left: 50px;
+
+}.app4{
+    width: 500px;
+    height: 400px;
+    background: orange;
+    float: left;
+    margin-left: 50px;
+
+}

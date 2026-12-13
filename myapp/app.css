@@ -1,0 +1,67 @@
+.app
+{
+    width: 1500px;
+    height: 60px;
+ background:red;  
+ float: left;  
+ margin-left: 50px;
+ margin-bottom: 50px;
+ margin-top: 50px;
+}
+.app2
+{
+    width: 850px;
+    height: 400px;
+ background:rgb(212, 255, 0); 
+ float:left;
+ margin-left: 50px;
+  margin-right: 50px;
+  margin-bottom: 50px; 
+}
+.app3
+{
+    width: 600px;
+    height: 400px;
+ background:rgb(205, 56, 131); 
+ float: left;
+  margin-right:10px;
+  padding-left: 10px;
+  margin-bottom:50px;
+
+}
+.app4
+{
+    width: 300px;
+    height:170px;
+ background:rgb(73, 25, 185);
+ float:left; 
+ margin-left: 50px; 
+ padding-left: 50px;
+}
+.app5
+{
+    width: 450px;
+    height: 200px;
+ background: green;  
+ float: left;  
+ margin-left: 40px;
+ padding-left: 10px;
+}
+.app6
+{
+    width: 600px;
+    height: 200px;
+ background:rgb(106, 11, 134); 
+ float:left;
+  margin-left: 60px;
+  margin-bottom: 50px; 
+}
+.app7
+{
+    width: 1500px;
+    height: 60px;
+ background:rgb(205, 56, 131); 
+ float: left; 
+  margin-left: 50px; 
+  margin-bottom: 50px;
+}
